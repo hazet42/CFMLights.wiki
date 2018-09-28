@@ -1,0 +1,6 @@
+Following modules are used by the software:
+
+* init.py: contains all routines and functions to startup the software (read config files, set verbose level, etc.)
+* 
+
+The main program is located in sunlight.py (TODO: to be renaimed soon).
