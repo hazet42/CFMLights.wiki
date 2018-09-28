@@ -5,4 +5,4 @@ Following modules are used by the software:
 
 The main program is located in sunlight.py (TODO: to be renaimed soon).
 
-The configuration parameters are stored in CFMLights.cfg.
+The configuration parameters are stored in CFMLights.cfg. The config file can only be edited manually, no configuration parameters are written by the software yet.
