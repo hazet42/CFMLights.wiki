@@ -2,7 +2,7 @@ Welcome to the CFMLights wiki!
 
 Here is the documentation for the project.
 1. Hardware:
-* Pin-Connectivity GPIO
+* [[Pin-Connectivity GPIO|PinGPIO]]
 
 
 
