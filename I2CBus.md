@@ -22,8 +22,19 @@ Add the SMBUS and I2C library to python:
 
 Install the Adafruit python3 library:
 
-`sudo apt-get install git build-essential python-dev
-cd ~
-git clone https://github.com/adafruit/Adafruit_Python_PCA9685.git
-cd Adafruit_Python_PCA9685
-sudo python3 setup.py install `
+`sudo pip3 install adafruit-circuitpython-servokit`
+
+
+The Channels are then set with:
+`import board
+import busio
+import adafruit_pca9685
+i2c = busio.I2C(board.SCL, board.SDA)
+hat = adafruit_pca9685.PCA9685(i2c)`
+
+`hat.frequency = 60`
+
+`led_channel = hat.channels[0]`
+
+`led_channel.duty_cycle = 0xffff`
+
