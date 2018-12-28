@@ -26,6 +26,7 @@ Install the Adafruit python3 library:
 
 
 The Channels are then set with:
+
 `import board
 import busio
 import adafruit_pca9685
