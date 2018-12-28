@@ -14,3 +14,16 @@ The I2C tools can be very userful, so:
 
 `sudo apt-get install -y i2c-tools`
 
+
+Add the SMBUS and I2C library to python:
+
+`sudo apt-get install python-smbus`
+
+
+Install the Adafruit python3 library:
+
+`sudo apt-get install git build-essential python-dev
+cd ~
+git clone https://github.com/adafruit/Adafruit_Python_PCA9685.git
+cd Adafruit_Python_PCA9685
+sudo python3 setup.py install `
